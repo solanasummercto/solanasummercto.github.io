@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-08T15:09:02.852Z",
-  "price": 0.000001484,
+  "updatedAt": "2026-12-09T01:18:58.427Z",
+  "price": 0,
   "supply": 991736816.662662,
   "burnedSince": 1783814400,
   "burned": {
     "amount": 7718845,
     "pct": 0.772,
-    "usd": 11.45,
+    "usd": 0,
     "count": 8
   },
   "buyback": {
     "summer": 51033349,
     "sol": 4.6766,
-    "usd": 75.73,
+    "usd": 0,
     "count": 103
   },
   "ansem": {
     "summer": 41519018,
-    "usd": 61.61,
+    "usd": 0,
     "count": 26
   },
   "feed": [
